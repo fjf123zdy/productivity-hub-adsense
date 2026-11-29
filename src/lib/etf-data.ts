@@ -1,4 +1,4 @@
-// Auto-updated: 2026-11-28T15:52:31.633Z
+// Auto-updated: 2026-11-29T15:54:56.125Z
 // Pre-loaded static ETF data for all tools
 // Data current as of late June 2026
 
